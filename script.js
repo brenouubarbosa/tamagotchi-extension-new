@@ -26,6 +26,7 @@ function recuperaEstado(){
 
 window.onload = function(){
   recuperaEstado();
+  verificaGif();
   atualizaBarras();
 }
 
@@ -46,13 +47,22 @@ const gifDuration = 11800;
 
 gif.addEventListener("DOMContentLoaded", troca_gif());
 
-function troca_gif() {
-  if (gif) {
+
+
+function verificaGif() {
+  const gifJaExibido = localStorage.getItem('gifJaExibido');
+  const gif = document.getElementById("gif");
+
+  if (gifJaExibido) {
+    // Se o GIF já foi exibido, mostra a imagem estática
+    gif.src = 'images/pintinho_parado.png';
+  } else {
+    // Exibe o GIF e define o tempo de execução
+    gif.src = 'images/teste.gif';
     setTimeout(function () {
       gif.src = 'images/pintinho_parado.png';
-    }, gifDuration);
-  } else {
-    console.error("Deu não");
+      localStorage.setItem('gifJaExibido', 'true');
+    }, 11800); // Duração do GIF em milissegundos (11,8 segundos)
   }
 }
 
