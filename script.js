@@ -8,34 +8,33 @@ var estado = {
   satisfeito: 100
 };
 
-var estado;
-
 function salvaEstado(){
   const estadoJSON = JSON.stringify(estado);
-  localStorage.estado = estadoJSON;
-  console.log("Salva estado");
+  localStorage.setItem('estado', estadoJSON);
+  console.log("Estado salvo:", estado);
 }
 
 function recuperaEstado(){
-  const estadoRec =  localStorage.estado;
-  estado = JSON.parse(estadoRec);
-  console.log("Recupera estado");
+  const estadoRec = localStorage.getItem('estado');
+  if (estadoRec) {
+    estado = JSON.parse(estadoRec);
+    console.log("Estado recuperado:", estado);
+  } else {
+    salvaEstado();
+  }
 }
 
-// window.onload = function(){
-//   if (localStorage.estado){
-//     recuperaEstado();
-//   }
-//   else {
-//     var estado = {
-//       fome: 10, 
-//       felicidade: 10,
-//       limpeza : 10,
-//       limpo: 100,
-//       feliz: 100,
-//       satisfeito: 100
-//     };
-//   }
+window.onload = function(){
+  recuperaEstado();
+  atualizaBarras();
+}
+
+function atualizaBarras() {
+  document.querySelector('.barintLimpeza').style.width = estado.limpo + "%";
+  document.querySelector('.barintBrincar').style.width = estado.feliz + "%";
+  document.querySelector('.barintFome').style.width = estado.satisfeito + "%";
+  salvaEstado();
+}
 
 const btnAlimentar = document.getElementById('alimentar');
 const btnBrincar = document.getElementById('brincar');
