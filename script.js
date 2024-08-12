@@ -45,7 +45,8 @@ const btnLimpar = document.getElementById('limpar');
 const gif = document.getElementById("gif");
 const gifDuration = 11800;
 
-gif.addEventListener("DOMContentLoaded", troca_gif());
+// essa linha ta impedindo a funcção decreaseStatus de funcionar
+// gif.addEventListener("DOMContentLoaded", troca_gif());
 
 
 
@@ -99,6 +100,9 @@ function brincar() {
   if(estado.feliz > 100){
     estado.feliz = 100;
   }
+  if(estado.felicidade > 10){
+    estado.felicidade = 10;
+  }
   console.log("FELICIDADE:" + estado.feliz);
   barras();
 }
@@ -112,9 +116,9 @@ function limpar() {
 function decreaseStatus() {
   estado.fome = Math.max(estado.fome - 1, 10);
   estado.satisfeito = estado.satisfeito - 10;
-  estado.felicidade = Math.max(estado.felicidade - 1, 0);
+  estado.felicidade = Math.max(estado.felicidade - 1, 10);
   estado.feliz = estado.feliz - 10;
-  estado.limpeza = Math.max(estado.limpeza - 1, 0);
+  estado.limpeza = Math.max(estado.limpeza - 1, 10);
   estado.limpo = estado.limpo - 10;
   if (estado.feliz < 0){
     estado.feliz = 0;
