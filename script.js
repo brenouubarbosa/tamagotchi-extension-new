@@ -117,6 +117,16 @@ function decreaseStatus() {
   barras();
 }
 
+/*
+
+Luiz fez a linha abaixo pra tentar resolver o problema da politica de segurança, mas deu outro erro
+lembrar de excluir o ondragstart no html
+
+var elemAlimentar = document.getElementById("alimentar");
+elemAlimentar.addEventListener("ondragstart", drag(event, elemAlimentar));
+
+*/
+
 setInterval(decreaseStatus, 5000);
 
 function dragStart(event) {
