@@ -27,19 +27,9 @@ function recuperaEstado(){
 window.onload = function(){
   recuperaEstado();
   verificaGif();
-  atualizaBarras();
+  barras();
 }
 
-function atualizaBarras() {
-  document.querySelector('.barintLimpeza').style.width = estado.limpo + "%";
-  document.querySelector('.barintBrincar').style.width = estado.feliz + "%";
-  document.querySelector('.barintFome').style.width = estado.satisfeito + "%";
-  salvaEstado();
-}
-
-const btnAlimentar = document.getElementById('alimentar');
-const btnBrincar = document.getElementById('brincar');
-const btnLimpar = document.getElementById('limpar');
 
 /* GIF */
 const gif = document.getElementById("gif");
@@ -53,7 +43,7 @@ const gifDuration = 11800;
 function verificaGif() {
   const gifJaExibido = localStorage.getItem('gifJaExibido');
   const gif = document.getElementById("gif");
-
+  
   if (gifJaExibido) {
     // Se o GIF já foi exibido, mostra a imagem estática
     gif.src = 'images/pintinho_parado.png';
@@ -66,10 +56,6 @@ function verificaGif() {
     }, 11800); // Duração do GIF em milissegundos (11,8 segundos)
   }
 }
-
-document.querySelector('.barintLimpeza').style.width = estado.limpo + "%";
-document.querySelector('.barintBrincar').style.width = estado.feliz + "%";
-document.querySelector('.barintFome').style.width = estado.satisfeito + "%";
 
 function barras() {
   document.querySelector('.barintLimpeza').style.width = estado.limpo + "%";
