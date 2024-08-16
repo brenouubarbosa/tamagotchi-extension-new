@@ -8,34 +8,34 @@ var estado = {
   satisfeito: 100
 };
 
+var estado;
+
 function salvaEstado(){
   const estadoJSON = JSON.stringify(estado);
-  localStorage.setItem('estado', estadoJSON);
-  console.log("Estado salvo:", estado);
+  localStorage.estado = estadoJSON;
+  console.log("Salva estado");
 }
 
 function recuperaEstado(){
-  const estadoRec = localStorage.getItem('estado');
-  if (estadoRec) {
-    estado = JSON.parse(estadoRec);
-    console.log("Estado recuperado:", estado);
-  } else {
-    salvaEstado();
-  }
+  const estadoRec =  localStorage.estado;
+  estado = JSON.parse(estadoRec);
+  console.log("Recupera estado");
 }
 
-window.onload = function(){
-  recuperaEstado();
-  verificaGif();
-  atualizaBarras();
-}
-
-function atualizaBarras() {
-  document.querySelector('.barintLimpeza').style.width = estado.limpo + "%";
-  document.querySelector('.barintBrincar').style.width = estado.feliz + "%";
-  document.querySelector('.barintFome').style.width = estado.satisfeito + "%";
-  salvaEstado();
-}
+// window.onload = function(){
+//   if (localStorage.estado){
+//     recuperaEstado();
+//   }
+//   else {
+//     var estado = {
+//       fome: 10, 
+//       felicidade: 10,
+//       limpeza : 10,
+//       limpo: 100,
+//       feliz: 100,
+//       satisfeito: 100
+//     };
+//   }
 
 const btnAlimentar = document.getElementById('alimentar');
 const btnBrincar = document.getElementById('brincar');
@@ -47,22 +47,13 @@ const gifDuration = 11800;
 
 gif.addEventListener("DOMContentLoaded", troca_gif());
 
-
-
-function verificaGif() {
-  const gifJaExibido = localStorage.getItem('gifJaExibido');
-  const gif = document.getElementById("gif");
-
-  if (gifJaExibido) {
-    // Se o GIF já foi exibido, mostra a imagem estática
-    gif.src = 'images/pintinho_parado.png';
-  } else {
-    // Exibe o GIF e define o tempo de execução
-    gif.src = 'images/teste.gif';
+function troca_gif() {
+  if (gif) {
     setTimeout(function () {
       gif.src = 'images/pintinho_parado.png';
-      localStorage.setItem('gifJaExibido', 'true');
-    }, 11800); // Duração do GIF em milissegundos (11,8 segundos)
+    }, gifDuration);
+  } else {
+    console.error("Deu não");
   }
 }
 
