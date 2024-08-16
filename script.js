@@ -8,10 +8,12 @@ var estado = {
   satisfeito: 100
 };
 
+var estado;
+
 function salvaEstado(){
   const estadoJSON = JSON.stringify(estado);
-  localStorage.setItem('estado', estadoJSON);
-  console.log("Estado salvo:", estado);
+  localStorage.estado = estadoJSON;
+  console.log("Salva estado");
 }
 
 function recuperaEstado(){
