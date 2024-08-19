@@ -1,8 +1,8 @@
-localStorage 
+localStorage
 var estado = {
-  fome: 10, 
+  fome: 10,
   felicidade: 10,
-  limpeza : 10,
+  limpeza: 10,
   limpo: 100,
   feliz: 100,
   satisfeito: 100
@@ -10,13 +10,13 @@ var estado = {
 
 var estado;
 
-function salvaEstado(){
+function salvaEstado() {
   const estadoJSON = JSON.stringify(estado);
   localStorage.estado = estadoJSON;
   console.log("Salva estado");
 }
 
-function recuperaEstado(){
+function recuperaEstado() {
   const estadoRec = localStorage.getItem('estado');
   if (estadoRec) {
     estado = JSON.parse(estadoRec);
@@ -26,26 +26,22 @@ function recuperaEstado(){
   }
 }
 
-window.onload = function(){
+window.onload = function () {
   recuperaEstado();
   verificaGif();
   barras();
 }
 
-
 /* GIF */
 const gif = document.getElementById("gif");
 const gifDuration = 11800;
-
 // essa linha ta impedindo a funcção decreaseStatus de funcionar
 // gif.addEventListener("DOMContentLoaded", troca_gif());
-
-
 
 function verificaGif() {
   const gifJaExibido = localStorage.getItem('gifJaExibido');
   const gif = document.getElementById("gif");
-  
+
   if (gifJaExibido) {
     // Se o GIF já foi exibido, mostra a imagem estática
     gif.src = 'images/pintinho_parado.png';
@@ -66,14 +62,12 @@ function barras() {
   salvaEstado();
 }
 
-//a barra de felicidade é autonoma
-// esse if do alimentar e brincar funciona como limitador, 
 function alimentar() {
   estado.fome = Math.max(estado.fome + 1, 10);
   estado.felicidade = Math.max(estado.felicidade + 1, 10);
   document.querySelector('.barintFome').style.width = estado.satisfeito + "%";
   estado.satisfeito = estado.satisfeito + 10;
-  if(estado.satisfeito > 100){
+  if (estado.satisfeito > 100) {
     estado.satisfeito = 100;
   }
   console.log("alimentando:" + estado.satisfeito);
@@ -85,10 +79,10 @@ function brincar() {
   estado.limpeza = Math.max(estado.limpeza - 1, 0);
   estado.limpo = estado.limpo - 10;
   estado.feliz = estado.feliz + 10;
-  if(estado.feliz > 100){
+  if (estado.feliz > 100) {
     estado.feliz = 100;
   }
-  if(estado.felicidade > 10){
+  if (estado.felicidade > 10) {
     estado.felicidade = 10;
   }
   console.log("FELICIDADE:" + estado.feliz);
@@ -108,10 +102,10 @@ function decreaseStatus() {
   estado.feliz = estado.feliz - 10;
   estado.limpeza = Math.max(estado.limpeza - 1, 10);
   estado.limpo = estado.limpo - 10;
-  if (estado.feliz < 0){
+  if (estado.feliz < 0) {
     estado.feliz = 0;
-  } 
-  if (estado.satisfeito < 0){
+  }
+  if (estado.satisfeito < 0) {
     estado.satisfeito = 0;
   }
   barras();
@@ -146,15 +140,15 @@ function allowDrop(event) {
   event.preventDefault();
 }
 
-function drop(event,target) {
+function drop(event, target) {
   event.preventDefault();
   const data = event.dataTransfer.getData("text");
   console.log("--" + data);
   if (data == 'alimentar') {
     alimentar();
-  } else if(data == 'limpar'){
+  } else if (data == 'limpar') {
     limpar();
-  } else if(data == 'brincar'){
+  } else if (data == 'brincar') {
     brincar();
   }
 }
