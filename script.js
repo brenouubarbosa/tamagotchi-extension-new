@@ -1,14 +1,11 @@
-localStorage 
 var estado = {
   fome: 10, 
   felicidade: 10,
-  limpeza : 10,
+  limpeza: 10,
   limpo: 100,
   feliz: 100,
   satisfeito: 100
 };
-
-var estado;
 
 function salvaEstado(){
   const estadoJSON = JSON.stringify(estado);
@@ -29,6 +26,7 @@ function recuperaEstado(){
 window.onload = function(){
   recuperaEstado();
   verificaGif();
+  limpar();
   barras();
 }
 
@@ -122,34 +120,29 @@ function decreaseStatus() {
 Luiz fez a linha abaixo pra tentar resolver o problema da politica de segurança, mas deu outro erro
 lembrar de excluir o ondragstart no html
 
-var elemAlimentar = document.getElementById("alimentar");
-elemAlimentar.addEventListener("ondragstart", drag(event, elemAlimentar));
-
 */
 
-setInterval(decreaseStatus, 5000);
+var elemAlimentar = document.getElementById("alimentar");
 
-function dragStart(event) {
+var elemTamagotchi = document.querySelector(".tamagotchi");
+
+
+document.ondragstart = function(event) {
   event.dataTransfer.setData("Text", event.target.id);
-}
+  console.log("-->>>> drag start");
+};
 
-function drag(event, el) {
-  event.dataTransfer.setData("Text", event.target.id);
-  console.log('--> ' + el.id);
-}
-
-function dragging(event) {
-  document.getElementById("demo").innerHTML = "The p element is being dragged";
-}
-
-function allowDrop(event) {
+/* Events fired on the drop target */
+document.ondragover = function(event) {
   event.preventDefault();
-}
+  //console.log("-->>>> drag over");
+};
 
-function drop(event,target) {
+document.ondrop = function(event) {
+  console.log("-->>>> drop");
   event.preventDefault();
-  const data = event.dataTransfer.getData("text");
-  console.log("--" + data);
+  var data = event.dataTransfer.getData("Text");
+  console.log("-->>>> ID: " + data);
   if (data == 'alimentar') {
     alimentar();
   } else if(data == 'limpar'){
@@ -157,4 +150,6 @@ function drop(event,target) {
   } else if(data == 'brincar'){
     brincar();
   }
-}
+};
+
+setInterval(decreaseStatus, 5000)
