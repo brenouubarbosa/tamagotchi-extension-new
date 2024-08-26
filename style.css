@@ -1,7 +1,10 @@
 .container {
     width: 300px;
     height: 400px;
-    background-color: burlywood;
+    background-image: url(images/fundoteste3.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100%;
     margin-left: auto;
     border: 8px solid black;
     position: relative;
@@ -27,6 +30,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    
 }
 
 .status {
@@ -71,24 +75,26 @@
     float: left;
     padding-left: 4px;
     padding-right: px;
-    /* background-image: url(images/melancia2.png);
+    background-image: url(images/melancia.png);
     background-repeat: no-repeat;
     background-color: transparent;
-    background-position: center; */
+    background-size: 100%;
 }
 
 .brinquedo {
     float: left;
     align-items: center;
+    
 }
 
 .banho {
     float: left;
     padding-right: 4px;
+    
 }
 
 button {
     width: 50px;
     height: 50px;
-    background-color: transparent;
+
 }
