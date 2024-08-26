@@ -1,11 +1,7 @@
 var estado = {
   fome: 10,
   felicidade: 10,
-  limpeza: 10,
-  limpeza: 10,
-  limpo: 100,
-  feliz: 100,
-  satisfeito: 100
+  limpeza: 10
 };
 
 function salvaEstado(){
@@ -34,7 +30,7 @@ window.onload = function () {
 /* GIF */
 const gif = document.getElementById("gif");
 const gifDuration = 11800;
-// essa linha ta impedindo a funcção decreaseStatus de funcionar
+// essa linha ta impedindo a função decreaseStatus de funcionar
 // gif.addEventListener("DOMContentLoaded", troca_gif());
 
 function verificaGif() {
@@ -50,84 +46,49 @@ function verificaGif() {
     setTimeout(function () {
       gif.src = 'images/pintinho_parado.png';
       localStorage.setItem('gifJaExibido', 'true');
-    }, 11800); // Duração do GIF em milissegundos (11,8 segundos)
+    }, gifDuration); // Duração do GIF em milissegundos (11,8 segundos)
   }
 }
 
 function barras() {
-  document.querySelector('.barintLimpeza').style.width = estado.limpo + "%";
-  document.querySelector('.barintBrincar').style.width = estado.feliz + "%";
-  document.querySelector('.barintFome').style.width = estado.satisfeito + "%";
+  document.querySelector('.barintLimpeza').style.width = estado.limpeza * 10 + "%";
+  document.querySelector('.barintBrincar').style.width = estado.felicidade * 10 + "%";
+  document.querySelector('.barintFome').style.width = estado.fome * 10 + "%";
   salvaEstado();
 }
 
 function alimentar() {
   estado.fome = Math.max(estado.fome + 1, 10);
-  estado.felicidade = Math.max(estado.felicidade + 1, 10);
-  document.querySelector('.barintFome').style.width = estado.satisfeito + "%";
-  estado.satisfeito = estado.satisfeito + 10;
-  if (estado.satisfeito > 100) {
-    estado.satisfeito = 100;
-  }
-  console.log("alimentando:" + estado.satisfeito);
+  estado.felicidade = Math.min(estado.felicidade + 1, 10);
+  console.log("alimentando: " + estado.fome);
   barras();
 }
 
 function brincar() {
-  estado.felicidade = Math.max(estado.felicidade + 1, 10);
+  estado.felicidade = Math.min(estado.felicidade + 1, 10);
   estado.limpeza = Math.max(estado.limpeza - 1, 0);
-  estado.limpo = estado.limpo - 10;
-  estado.feliz = estado.feliz + 10;
-  if (estado.feliz > 100) {
-    estado.feliz = 100;
-  }
-  if (estado.felicidade > 10) {
-    estado.felicidade = 10;
-  }
-  console.log("FELICIDADE:" + estado.feliz);
+  console.log("FELICIDADE: " + estado.felicidade);
   barras();
 }
 
 function limpar() {
   estado.limpeza = 10;
-  estado.limpo = 100;
   barras();
 }
 
 function decreaseStatus() {
-  estado.fome = Math.max(estado.fome - 1, 10);
-  estado.satisfeito = estado.satisfeito - 10;
-  estado.felicidade = Math.max(estado.felicidade - 1, 10);
-  estado.feliz = estado.feliz - 10;
-  estado.limpeza = Math.max(estado.limpeza - 1, 10);
-  estado.limpo = estado.limpo - 10;
-  if (estado.feliz < 0) {
-    estado.feliz = 0;
-  }
-  if (estado.satisfeito < 0) {
-    estado.satisfeito = 0;
-  }
+  estado.fome = Math.max(estado.fome - 1, 0);
+  estado.felicidade = Math.max(estado.felicidade - 1, 0);
+  estado.limpeza = Math.max(estado.limpeza - 1, 0);
   barras();
 }
 
-/*
-
-Luiz fez a linha abaixo pra tentar resolver o problema da politica de segurança, mas deu outro erro
-lembrar de excluir o ondragstart no html
-
-*/
-
-var elemAlimentar = document.getElementById("alimentar");
-
-var elemTamagotchi = document.querySelector(".tamagotchi");
-
-
+/* Código relacionado ao drag-and-drop */
 document.ondragstart = function(event) {
   event.dataTransfer.setData("Text", event.target.id);
   console.log("-->>>> drag start");
 };
 
-/* Events fired on the drop target */
 document.ondragover = function(event) {
   event.preventDefault();
   //console.log("-->>>> drag over");
@@ -147,4 +108,4 @@ document.ondrop = function(event) {
   }
 };
 
-setInterval(decreaseStatus, 5000)
+setInterval(decreaseStatus, 5000);
