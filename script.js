@@ -35,19 +35,20 @@ const gifDuration = 11800;
 
 function verificaGif() {
   const gifJaExibido = localStorage.getItem('gifJaExibido');
+  const sobre = document.getElementById("sobrepoe");
   const gif = document.getElementById("gif");
 
   if (gifJaExibido) {
     // Se o GIF já foi exibido, mostra a imagem estática e configura os eventos de mouse
     gif.src = 'images/pintinho_parado.png';
-    adicionarEventosMouse(gif);
+    adicionarEventosMouse(sobre); ///DIV NO
   } else {
     // Exibe o GIF e configura a troca para a imagem estática após o tempo definido
     gif.src = 'images/teste.gif';
     setTimeout(function () {
       gif.src = 'images/pintinho_parado.png';
       localStorage.setItem('gifJaExibido', 'true');
-      adicionarEventosMouse(gif);
+      adicionarEventosMouse(sobre);
     }, gifDuration); // Duração do GIF em milissegundos (11,8 segundos)
   }
 }
@@ -55,11 +56,10 @@ function verificaGif() {
 // Função para adicionar eventos de mouse
 function adicionarEventosMouse(element) {
   element.onmouseover = function() {
-    element.src = 'images/pisca.png'; // Imagem quando o mouse está sobre
+    gif.src = 'images/pisca.png'; // Imagem quando o mouse está sobre
   }
-
   element.onmouseout = function() {
-    element.src = 'images/pintinho_parado.png'; // Imagem original quando o mouse sai
+    gif.src = 'images/pintinho_parado.png'; // Imagem original quando o mouse sai
   }
 }
 
