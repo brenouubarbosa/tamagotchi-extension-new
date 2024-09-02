@@ -50,6 +50,15 @@ function verificaGif() {
   }
 }
 
+// Adiciona eventos de mouseover e mouseout para trocar a imagem
+gif.onmouseover = function() {
+  gif.src = 'images/pisca.png'; // Imagem quando o mouse está sobre
+}
+
+gif.onmouseout = function() {
+  gif.src = 'images/pintinho_parado.png'; // Imagem original quando o mouse sai
+}
+
 function barras() {
   document.querySelector('.barintFome').style.width = estado.fome * 10 + "%";
   document.querySelector('.barintBrincar').style.width = estado.felicidade * 10 + "%";
