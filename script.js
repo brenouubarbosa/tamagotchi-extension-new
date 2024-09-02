@@ -23,8 +23,8 @@ function recuperaEstado() {
 window.onload = function () {
   recuperaEstado();
   verificaGif();
-  limpar();
   barras();
+  limpar();
 }
 
 /* GIF */
@@ -67,14 +67,14 @@ function barras() {
 }
 
 function alimentar() {
-  estado.fome = Math.max(estado.fome + 1, 10);
+  estado.fome = Math.min(estado.fome + 1, 10);
   estado.felicidade = Math.min(estado.felicidade + 1, 10);
   console.log("alimentando: " + estado.fome);
   barras();
 }
 
 function brincar() {
-  estado.felicidade = Math.min(estado.felicidade + 1, 10);
+  estado.felicidade = Math.min(estado.felicidade + 2, 10);
   estado.limpeza = Math.max(estado.limpeza - 1, 0);
   console.log("FELICIDADE: " + estado.felicidade);
   barras();
