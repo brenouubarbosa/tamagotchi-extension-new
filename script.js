@@ -51,9 +51,9 @@ function verificaGif() {
 }
 
 function barras() {
-  document.querySelector('.barintLimpeza').style.width = estado.limpeza * 10 + "%";
-  document.querySelector('.barintBrincar').style.width = estado.felicidade * 10 + "%";
   document.querySelector('.barintFome').style.width = estado.fome * 10 + "%";
+  document.querySelector('.barintBrincar').style.width = estado.felicidade * 10 + "%";
+  document.querySelector('.barintLimpeza').style.width = estado.limpeza * 10 + "%";
   salvaEstado();
 }
 
