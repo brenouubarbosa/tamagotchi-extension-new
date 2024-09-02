@@ -65,7 +65,7 @@ function alimentar() {
 }
 
 function brincar() {
-  estado.felicidade = Math.min(estado.felicidade + 1, 10);
+  estado.felicidade = Math.min(estado.felicidade + 2, 10);
   estado.limpeza = Math.max(estado.limpeza - 1, 0);
   console.log("FELICIDADE: " + estado.felicidade);
   barras();
