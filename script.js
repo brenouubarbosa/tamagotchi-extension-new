@@ -23,8 +23,8 @@ function recuperaEstado() {
 window.onload = function () {
   recuperaEstado();
   verificaGif();
-  barras();
   limpar();
+  barras();
 }
 
 /* GIF */
@@ -38,25 +38,29 @@ function verificaGif() {
   const gif = document.getElementById("gif");
 
   if (gifJaExibido) {
-    // Se o GIF já foi exibido, mostra a imagem estática
+    // Se o GIF já foi exibido, mostra a imagem estática e configura os eventos de mouse
     gif.src = 'images/pintinho_parado.png';
+    adicionarEventosMouse(gif);
   } else {
-    // Exibe o GIF e define o tempo de execução
+    // Exibe o GIF e configura a troca para a imagem estática após o tempo definido
     gif.src = 'images/teste.gif';
     setTimeout(function () {
       gif.src = 'images/pintinho_parado.png';
       localStorage.setItem('gifJaExibido', 'true');
+      adicionarEventosMouse(gif);
     }, gifDuration); // Duração do GIF em milissegundos (11,8 segundos)
   }
 }
 
-// Adiciona eventos de mouseover e mouseout para trocar a imagem
-gif.onmouseover = function() {
-  gif.src = 'images/pisca.png'; // Imagem quando o mouse está sobre
-}
+// Função para adicionar eventos de mouse
+function adicionarEventosMouse(element) {
+  element.onmouseover = function() {
+    element.src = 'images/pisca.png'; // Imagem quando o mouse está sobre
+  }
 
-gif.onmouseout = function() {
-  gif.src = 'images/pintinho_parado.png'; // Imagem original quando o mouse sai
+  element.onmouseout = function() {
+    element.src = 'images/pintinho_parado.png'; // Imagem original quando o mouse sai
+  }
 }
 
 function barras() {
@@ -67,14 +71,14 @@ function barras() {
 }
 
 function alimentar() {
-  estado.fome = Math.min(estado.fome + 1, 10);
+  estado.fome = Math.max(estado.fome + 1, 10);
   estado.felicidade = Math.min(estado.felicidade + 1, 10);
   console.log("alimentando: " + estado.fome);
   barras();
 }
 
 function brincar() {
-  estado.felicidade = Math.min(estado.felicidade + 2, 10);
+  estado.felicidade = Math.min(estado.felicidade + 1, 10);
   estado.limpeza = Math.max(estado.limpeza - 1, 0);
   console.log("FELICIDADE: " + estado.felicidade);
   barras();
