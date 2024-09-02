@@ -6,7 +6,7 @@
     background-repeat: no-repeat;
     background-size: 100%;
     margin-left: auto;
-    border: 8px solid black;
+    border: 8px solid burlywood;
     position: relative;
 }
 
@@ -61,7 +61,7 @@
 .barint {
     width: 100%;
     height: 100%;
-    background-color: green;
+    background-color: greenyellow;
 }
 
 .status-item p {
@@ -75,16 +75,45 @@
     float: left;
     padding-left: 4px;
     padding-right: px;
-    background-image: url(images/melancia.png);
-    background-repeat: no-repeat;
-    background-color: transparent;
-    background-size: 100%;
 }
+
+#alimentar{
+    background-image: url(images/melancia3.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    border-width: 0;
+    background-color: inherit;
+}
+
+#brincar{
+    background-image: url(images/Design\ sem\ nome.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    border-width: 0;
+    background-color: inherit;
+}
+
 
 .brinquedo {
     float: left;
     align-items: center;
-    
+    background-image: url(images/1.png);
+    background-repeat: no-repeat;  
+    background-size: 100%;
+}
+.banho {
+    float: left;
+    align-items: center;
+    background-image: url(images/esponja.png);
+    background-repeat: no-repeat;  
+    background-size: 100%;
+}
+#limpar{
+    background-image: url(images/esponja.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    border-width: 0;
+    background-color: inherit;
 }
 
 .banho {
