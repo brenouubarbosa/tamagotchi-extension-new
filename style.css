@@ -101,13 +101,15 @@
     background-repeat: no-repeat;  
     background-size: 100%;
 }
-.banho {
+
+/* .banho {
     float: left;
     align-items: center;
     background-image: url(images/esponja.png);
     background-repeat: no-repeat;  
     background-size: 100%;
-}
+} */
+
 #limpar{
     background-image: url(images/esponja.png);
     background-repeat: no-repeat;
