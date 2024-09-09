@@ -93,6 +93,8 @@
     background-size: 100% 100%;
     border-width: 0;
     background-color: inherit;
+    width: 50px;
+    height: 50px;
 }
 
 #brincar{
@@ -101,6 +103,8 @@
     background-size: 100% 100%;
     border-width: 0;
     background-color: inherit;
+    width: 50px;
+    height: 50px;
 }
 
 
@@ -126,6 +130,8 @@
     background-size: 100% 100%;
     border-width: 0;
     background-color: inherit;
+    width: 50px;
+    height: 50px;
 }
 
 .banho {
@@ -134,8 +140,24 @@
     
 }
 
-button {
-    width: 50px;
-    height: 50px;
 
+.navegar{
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    border-width: 0;
+    background-color: inherit;
+    padding-top: 65%;
+}
+
+.cozinha{
+    width: 300px;
+    height: 400px;
+    background-image: url(images/testecozinha.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    margin-left: auto;
+    border: 8px solid burlywood;
+    position: relative;
 }
