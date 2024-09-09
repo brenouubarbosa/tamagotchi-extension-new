@@ -38,9 +38,8 @@
     bottom: 0;
     position: absolute;
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
 }
 
 .status {
@@ -81,11 +80,6 @@
     display: none;
 }
 
-.alimento {
-    float: left;
-    padding-left: 4px;
-    padding-right: px;
-}
 
 #alimentar{
     background-image: url(images/melancia3.png);
@@ -95,6 +89,9 @@
     background-color: inherit;
     width: 50px;
     height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 #brincar{
@@ -105,24 +102,11 @@
     background-color: inherit;
     width: 50px;
     height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-
-.brinquedo {
-    float: left;
-    align-items: center;
-    background-image: url(images/1.png);
-    background-repeat: no-repeat;  
-    background-size: 100%;
-}
-
-/* .banho {
-    float: left;
-    align-items: center;
-    background-image: url(images/esponja.png);
-    background-repeat: no-repeat;  
-    background-size: 100%;
-} */
 
 #limpar{
     background-image: url(images/esponja.png);
@@ -132,6 +116,9 @@
     background-color: inherit;
     width: 50px;
     height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .banho {
@@ -140,24 +127,39 @@
     
 }
 
-
-.navegar{
-    width: 20px;
-    height: 20px;
+.navegar-direita{
+    right: 0;
     position: absolute;
     border-width: 0;
-    background-color: inherit;
-    padding-top: 65%;
+    display: flex;
+    margin-top: 65%;
+    margin-right: 5px;
+    bottom: 0;
+    margin-bottom: 20px;
+    z-index: 1;
+
+}
+
+.navegar-esquerda{
+    left: 0;
+    position: absolute;
+    border-width: 0;
+    display: flex; 
+    bottom: 0;
+    margin-left: 5px;
+    margin-bottom: 20px;
+    z-index: 1;
 }
 
 .cozinha{
     width: 300px;
     height: 400px;
-    background-image: url(images/testecozinha.jpg);
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: 100%;
-    margin-left: auto;
-    border: 8px solid burlywood;
-    position: relative;
+    background-image: url(images/cozinha.png);
+   
+}
+
+.banheiro{
+    width: 300px;
+    height: 400px;
+    background-image: url(images/banheiro.png);
 }
