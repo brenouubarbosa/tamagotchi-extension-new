@@ -80,7 +80,6 @@
     display: none;
 }
 
-
 #alimentar{
     background-image: url(images/melancia3.png);
     background-repeat: no-repeat;
@@ -128,27 +127,45 @@
 }
 
 .navegar-direita{
+    width: 30px;
+    height: 30px;
     right: 0;
     position: absolute;
-    border-width: 0;
     display: flex;
     margin-top: 65%;
     margin-right: 5px;
     bottom: 0;
-    margin-bottom: 20px;
+    margin-bottom: 15px;
     z-index: 1;
+    border-width: 0;
+    background-image: url(images/maiorque.png);
+    background-color: inherit;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-color: rgba(255, 255, 255, 0.4); /* Fundo branco com 40% de transparência */
+    border-radius: 40%;
+    
 
 }
 
 .navegar-esquerda{
+    width: 30px;
+    height: 30px;
     left: 0;
     position: absolute;
-    border-width: 0;
     display: flex; 
     bottom: 0;
     margin-left: 5px;
-    margin-bottom: 20px;
+    margin-bottom: 15px;
     z-index: 1;
+    border-width: 0;
+    background-image: url(images/menorque.png);
+    background-color: inherit;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-color: rgba(255, 255, 255, 0.4); /* Fundo branco com 40% de transparência */
+    border-radius: 40%;
+    
 }
 
 .cozinha{
