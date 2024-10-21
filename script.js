@@ -100,13 +100,13 @@ function decreaseStatus() {
 document.ondragstart = function(event) {
   event.dataTransfer.setData("Text", event.target.id);
   console.log("-->>>> drag start");
+  style.
 };
 
 document.ondragover = function(event) {
   event.preventDefault();
   //console.log("-->>>> drag over");
 };
-
 document.ondrop = function(event) {
   console.log("-->>>> drop");
   event.preventDefault();
