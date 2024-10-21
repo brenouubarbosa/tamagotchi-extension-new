@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Forca</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game">
+        <h1>Jogo da Forca</h1>
+        <div id="jogo">
+            <p id="palavra"></p>
+            <p>Tentativas restantes: <span id="tentativas"></span></p>
+            <p>Letras erradas: <span id="letras-erradas"></span></p>
+            <input type="text" id="letra" maxlength="1" placeholder="Digite uma letra">
+            <button onclick="adivinharLetra()">Adivinhar</button>
+            <p id="mensagem"></p>
+        </div>
+        <script src="script.js"></script>
+    </div>
+</body>
+</html>

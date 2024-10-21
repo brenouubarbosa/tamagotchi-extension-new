@@ -1,0 +1,36 @@
+let palavras = ["javascript", "programa", "web", "desafio"];
+let palavra = palavras[Math.floor(Math.random() * palavras.length)];
+let letrasDescobertas = Array(palavra.length).fill("_");
+let tentativas = 6;
+let letrasErradas = [];
+
+document.getElementById("palavra").innerHTML = letrasDescobertas.join(" ");
+document.getElementById("tentativas").innerHTML = tentativas;
+
+function adivinharLetra() {
+    let letra = document.getElementById("letra").value.toLowerCase();
+    document.getElementById("letra").value = "";
+
+    if (letra === "" || letra.length !== 1) return;
+
+    if (palavra.includes(letra)) {
+        for (let i = 0; i < palavra.length; i++) {
+            if (palavra[i] === letra) {
+                letrasDescobertas[i] = letra;
+            }
+        }
+    } else {
+        letrasErradas.push(letra);
+        tentativas--;
+    }
+
+    document.getElementById("palavra").innerHTML = letrasDescobertas.join(" ");
+    document.getElementById("tentativas").innerHTML = tentativas;
+    document.getElementById("letras-erradas").innerHTML = letrasErradas.join(", ");
+
+    if (tentativas === 0) {
+        document.getElementById("mensagem").innerHTML = "Você perdeu! A palavra era: " + palavra;
+    } else if (!letrasDescobertas.includes("_")) {
+        document.getElementById("mensagem").innerHTML = "Parabéns, você venceu!";
+    }
+}
