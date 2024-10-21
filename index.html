@@ -8,14 +8,9 @@
 </head>
 <body>
     <div class="container">
-        <div>
+        <div class="navegar">
             <a href="cozinha.html">
-                <button class="navegar-direita">  </button>
-            </a>
-        </div>
-        <div>
-            <a href="banheiro.html">
-                <button class="navegar-esquerda">  </button>
+                <button> > </button>
             </a>
         </div>
         <div class="status">
@@ -37,7 +32,7 @@
             </div>
             <div class="status-item">
                 <div class="bar" id="bar-limpeza">
-                    <div class="barint barintLimpeza">
+                    <div lass="barint barintLimpeza">
                         <p>limpeza</p>
                     </div>
                 </div>
@@ -50,16 +45,15 @@
             <div id="sobrepoe"></div>
         </div>
         <div class="controls">
-            
+            <div class="alimento">
+                <button  class="bAlimentar" draggable="true" id="alimentar"></button>
+            </div>
             <div class="brinquedo">
                 <button class="bBrincar" draggable="true" id="brincar"></button>
             </div>
-            
-            <a href="jogos/forca/index.html"><button>1</button></a>
-            <a href="jogos/guessNum/index.html"><button>2</button></a>
-            <a href="jogos/pedPapTes/index.html"><button>3</button></a>
-            <a href="jogos/quiz/index.html"><button>4</button></a>
-
+            <div class="banho">
+                <button class="bLavar" draggable="true" id="limpar"></button>
+            </div>
         </div>
     </div>
     <script defer src="script.js" defer></script>
