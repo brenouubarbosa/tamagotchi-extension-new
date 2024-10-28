@@ -28,3 +28,5 @@ function verificarResposta() {
         document.querySelector("button").style.display = "none";
     }
 }
+
+document.getElementById("btnVerificar").addEventListener("click", verificarResposta);

@@ -23,7 +23,6 @@ function recuperaEstado() {
 window.onload = function () {
   recuperaEstado();
   verificaGif();
-  limpar();
   barras();
 }
 
