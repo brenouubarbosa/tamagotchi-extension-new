@@ -4,6 +4,31 @@ body {
     background-color: #f4f4f4;
 }
 
+@font-face {
+    font-family: 'Mojang';
+    src: url('../../fontes/Mojang-Regular.ttf') format('truetype'); /* Substitua pelo caminho correto */
+}
+
+.pergunta{
+    font-family: 'Mojang', sans-serif;
+    color: white;
+}
+.volta{
+    float: left;
+    background-image: url(../../images/botãoVolta.png);
+    width: 50px;
+    height: 50px;
+    background-position: center;
+    background-color: inherit;
+    border-width: 0;
+}
+
+.menu{
+    width: 99%;
+    height: 60px;
+    border: 2px solid red;
+}
+
 #quiz {
     margin: 50px auto;
     width: 300px;
@@ -28,7 +53,7 @@ button {
 .game {
     width: 300px;
     height: 400px;
-    background-image: url(images/fundoteste3.png);
+    background-image: url(../../images/fundoQuiz.png);
     background-position: center;
     background-repeat: no-repeat;
     background-size: 100%;
