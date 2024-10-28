@@ -150,3 +150,23 @@ window.addEventListener('DOMContentLoaded', function() {
   verificaGif(); // Chama a função que exibe o gif ou imagem estática
   piscarAleatorio(); // Inicia o piscar aleatório
 });
+
+//tentativa de fazer funcionar
+// Seleciona os elementos
+const jogarBtn = document.getElementById('jogar');
+const sobrepoe = document.getElementById('sobrepoe');
+
+// Função para iniciar o arraste
+jogarBtn.addEventListener('dragstart', (event) => {
+    event.dataTransfer.setData('text/plain', ''); // Define o dado a ser transferido, neste caso, uma string vazia.
+});
+
+// Permite que o elemento sobrepoe receba o item arrastado
+sobrepoe.addEventListener('dragover', (event) => {
+    event.preventDefault(); // Impede o comportamento padrão para permitir o drop
+});
+
+// Detecta quando o botão é solto em cima do elemento sobrepoe
+sobrepoe.addEventListener('drop', () => {
+    window.location.href = '/jogos/menu.html'; // Redireciona para a página desejada
+});
