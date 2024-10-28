@@ -39,9 +39,16 @@ input {
     margin-top: 10px;
 }
 
-button {
-    font-size: 16px;
-    margin-top: 10px;
+#btnVerificar{
+    background-image: url(../../images/botãoQuiz.png);
+    background-size: auto;
+    position: relative;
+    background-repeat: no-repeat;
+    width: 70px;
+    height: 60px;
+    background-position: center;
+    background-color: inherit;
+    border-width: 0;
 }
 
 #mensagem {
