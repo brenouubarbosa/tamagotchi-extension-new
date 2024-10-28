@@ -34,3 +34,5 @@ function adivinharLetra() {
         document.getElementById("mensagem").innerHTML = "Parabéns, você venceu!";
     }
 }
+
+document.getElementById("btnAdivinhar").addEventListener("click", adivinharLetra);

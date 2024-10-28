@@ -13,3 +13,5 @@ function adivinhar() {
         document.getElementById("resultado").innerHTML = "Parabéns! Você acertou em " + tentativas + " tentativas.";
     }
 }
+
+document.getElementById("btnAdivinhar").addEventListener("click", adivinhar);

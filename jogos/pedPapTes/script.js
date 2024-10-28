@@ -17,3 +17,8 @@ function jogar(escolhaJogador) {
 
     document.getElementById("resultado").innerHTML = "Computador escolheu " + escolhaComputador + ". " + resultado;
 }
+
+// Adiciona os event listeners aos botões
+document.getElementById("btnPedra").addEventListener("click", () => jogar('pedra'));
+document.getElementById("btnPapel").addEventListener("click", () => jogar('papel'));
+document.getElementById("btnTesoura").addEventListener("click", () => jogar('tesoura'));
