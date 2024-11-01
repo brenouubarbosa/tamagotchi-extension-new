@@ -13,8 +13,14 @@ body {
     font-family: 'Mojang', sans-serif;
     color: white;
 }
+
+#pergunta{
+    font-family: 'Mojang', sans-serif;
+    color: white;
+}
 .volta{
-    float: left;
+    margin-top: 6px;
+    margin-right: 240px;
     background-image: url(../../images/botãoVolta.png);
     width: 50px;
     height: 50px;
@@ -41,14 +47,18 @@ input {
 
 #btnVerificar{
     background-image: url(../../images/botãoQuiz.png);
-    background-size: auto;
-    position: relative;
+    background-size: cover;
     background-repeat: no-repeat;
-    width: 70px;
+    width: 100px;
     height: 60px;
     background-position: center;
     background-color: inherit;
     border-width: 0;
+    
+    padding: 10px 20px;
+    margin-top: 3px;
+    border-radius: 5px;
+    cursor: pointer;
 }
 
 #mensagem {
@@ -67,4 +77,21 @@ input {
     margin-left: auto;
     border: 8px solid burlywood;
     position: relative;
+}
+
+#resposta{
+    border: none;
+    border-radius: 5%;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.form{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        margin-top: 20px;
+    
 }
