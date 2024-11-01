@@ -33,19 +33,30 @@ const gifDuration = 11800;
 function verificaGif() {
   const gifJaExibido = localStorage.getItem('gifJaExibido');
   const sobre = document.getElementById("sobrepoe");
-  gif = document.getElementById("gif");
+
 
   if (gifJaExibido) {
+    console.log("exibido");
     // Se o GIF já foi exibido, mostra a imagem estática e configura os eventos de mouse
     gif.src = 'images/pintinho_parado.png';
     adicionarEventosMouse(sobre); ///DIV NO
   } else {
     // Exibe o GIF e configura a troca para a imagem estática após o tempo definido
+    document.querySelector(".navegar-direita").disabled = true;
+    document.querySelector(".navegar-esquerda").disabled = true;
+    document.querySelector(".navegar-direita").style.display = "none";
+    document.querySelector(".navegar-esquerda").style.display = "none";
     gif.src = 'images/teste.gif';
+    let gifCarregando = true;
     setTimeout(function () {
       gif.src = 'images/pintinho_parado.png';
       localStorage.setItem('gifJaExibido', 'true');
       adicionarEventosMouse(sobre);
+      document.querySelector(".navegar-direita").disabled = false;
+      document.querySelector(".navegar-esquerda").disabled = false;
+      document.querySelector(".navegar-direita").style.display = "block";
+      document.querySelector(".navegar-esquerda").style.display = "block";
+      let gifCarregando = false;
     }, gifDuration); // Duração do GIF em milissegundos (11,8 segundos)
   }
 }
@@ -122,24 +133,29 @@ setInterval(decreaseStatus, 5000);
 //Piscar aleatoriamente
 
 function piscarAleatorio() {
-  const gif = document.getElementById("gif");
+ 
 
-  // Define o tempo aleatório para o próximo piscar entre 3 e 10 segundos
-  const tempoAleatorio = Math.random() * (7000 - 3000) + 3000; // Entre 3000ms (3s) e 7000ms (7s)
+    // Define o tempo aleatório para o próximo piscar entre 3 e 10 segundos
+    const tempoAleatorio = Math.random() * (7000 - 3000) + 3000; // Entre 3000ms (3s) e 7000ms (7s)
 
-  setTimeout(function() {
-    // Muda a imagem para o gif de piscar
-    gif.src = 'images/pisca.png';
-
-    // Após 500ms (ou o tempo de duração do piscar), volta para a imagem original
     setTimeout(function() {
-      gif.src = 'images/pintinho_parado.png';
+      // Muda a imagem para o gif de piscar 
       
-      // Chama a função novamente para continuar piscando aleatoriamente
-      piscarAleatorio();
-    }, 500); // Duração do piscar (ajuste conforme necessário)
-    
-  }, tempoAleatorio);
+      gif.src = 'images/pisca.png';
+     
+      // Após 500ms (ou o tempo de duração do piscar), volta para a imagem original
+      setTimeout(function() {
+        
+      gif.src = 'images/pintinho_parado.png';
+       
+        
+        
+        // Chama a função novamente para continuar piscando aleatoriamente
+        piscarAleatorio();
+      }, 500); // Duração do piscar (ajuste conforme necessário)
+      
+    }, tempoAleatorio);
+     
 }
 
 // Inicializa a função de piscar aleatório ao carregar a página
