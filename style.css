@@ -231,10 +231,10 @@
 .divjogo{
     width: 100px;
     height: 100px;
-    margin-left: 25px;
     display: flex;
-    margin-top: 66px;
     align-items: center;
+    border-width: 0;
+    align-content: center;
 }
 
 .divide-dir{
@@ -250,4 +250,11 @@
     height: 400px;
 
     float: left; 
+}
+
+.entrar-jogo{
+    display: inline-block;
+    border: 1px solid black;
+    margin-top: 66px;
+    margin-left: 25px;
 }
