@@ -44,9 +44,9 @@ function verificarResposta() {
 
     // Verifica se a resposta do usuário está correta
     if (respostaUsuario === perguntas[perguntaAtual].resposta) {
-        mensagem.innerHTML = "Correto!";
+        mensagem.innerHTML = '<span style="color: green;">Correto!</span>';
     } else {
-        mensagem.innerHTML = "Errado! A resposta correta é " + perguntas[perguntaAtual].resposta + ".";
+        mensagem.innerHTML = '<span style="color: red;">Errado! A resposta correta é ' + perguntas[perguntaAtual].resposta + '.</span>';
     }
 
     // Avança para a próxima pergunta ou finaliza o quiz
@@ -54,18 +54,12 @@ function verificarResposta() {
     if (perguntaAtual < perguntas.length) {
         setTimeout(mostrarPergunta, 1000); // Mostra a próxima pergunta após 1 segundo
     } else {
-        finalizarQuiz();
+        mensagem.innerHTML = "Quiz finalizado!";
+        document.getElementById("pergunta").innerHTML = "";
+        document.getElementById("resposta").style.display = "none";
+        document.querySelector("button").style.display = "none";
     }
-}
-
-// Função para finalizar o quiz
-function finalizarQuiz() {
-    document.getElementById("pergunta").innerHTML = "Quiz finalizado!";
-    document.getElementById("resposta").style.display = "none";
-    document.getElementById("btnVerificar").style.display = "none";
-    document.getElementById("mensagem").innerHTML = "Parabéns por completar o quiz!";
 }
 
 // Inicializa o quiz mostrando a primeira pergunta
 document.getElementById("btnVerificar").addEventListener("click", verificarResposta);
-mostrarPergunta();
