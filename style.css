@@ -231,30 +231,36 @@
 .divjogo{
     width: 100px;
     height: 100px;
-    display: flex;
     align-items: center;
     border-width: 0;
-    align-content: center;
+    text-align: center;
+    font-family: 'Mojang', sans-serif;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 30%;
+    font-size: medium;
+
 }
 
 .divide-dir{
     width: 150px;
     height: 400px;
     background-size: 100% 100%;
-
     float: left;
 }
 
 .divide-esq{
     width: 150px;
     height: 400px;
-
     float: left; 
 }
 
 .entrar-jogo{
     display: inline-block;
-    border: 1px solid black;
     margin-top: 66px;
     margin-left: 25px;
+}
+
+@font-face {
+    font-family: 'Mojang';
+    src: url('fontes/Mojang-Regular.ttf') format('truetype'); /* Substitua pelo caminho correto */
 }
