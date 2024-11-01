@@ -29,13 +29,11 @@ window.onload = function () {
 /* GIF */
 const gif = document.getElementById("gif");
 const gifDuration = 11800;
-// essa linha ta impedindo a função decreaseStatus de funcionar
-// gif.addEventListener("DOMContentLoaded", troca_gif());
 
 function verificaGif() {
   const gifJaExibido = localStorage.getItem('gifJaExibido');
   const sobre = document.getElementById("sobrepoe");
-  const gif = document.getElementById("gif");
+  gif = document.getElementById("gif");
 
   if (gifJaExibido) {
     // Se o GIF já foi exibido, mostra a imagem estática e configura os eventos de mouse
