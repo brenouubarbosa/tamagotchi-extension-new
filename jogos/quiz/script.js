@@ -12,9 +12,9 @@ function verificarResposta() {
     let mensagem = document.getElementById("mensagem");
 
     if (respostaUsuario === perguntas[perguntaAtual].resposta) {
-        mensagem.innerHTML = "Correto!";
+        mensagem.innerHTML = '<span style="color: green;">Correto!</span>';
     } else {
-        mensagem.innerHTML = "Errado! A resposta correta é " + perguntas[perguntaAtual].resposta + ".";
+        mensagem.innerHTML = '<span style="color: red;">Errado! A resposta correta é ' + perguntas[perguntaAtual].resposta + '.</span>';
     }
 
     perguntaAtual++;
@@ -22,7 +22,7 @@ function verificarResposta() {
         document.getElementById("pergunta").innerHTML = perguntas[perguntaAtual].pergunta;
         document.getElementById("resposta").value = "";
     } else {
-        mensagem.innerHTML = "Quiz finalizado!";
+        mensagem.innerHTML = '<span style="color: blue;">Quiz finalizado!</span>';
         document.getElementById("pergunta").innerHTML = "";
         document.getElementById("resposta").style.display = "none";
         document.querySelector("button").style.display = "none";
