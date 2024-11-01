@@ -204,5 +204,57 @@
 .menu{
     width: 300px;
     height: 400px;
-    background-image: url(images/fliperama.png);
+    background-image: url(images/nuvem.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.voltar-flip{
+    width: 30px;
+    height: 30px;
+    left: 10;
+    position: absolute;
+    display: flex; 
+    top: 0;
+    margin-left: 12px;
+    margin-top: 20px;
+    z-index: 1;
+    border-width: 0;
+    background-image: url(images/menorque.png);
+    background-color: inherit;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-color: rgba(255, 255, 255, 0.7); /* Fundo branco com 40% de transparência */
+    border-radius: 40%;
+}
+
+.divjogo{
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    border-width: 0;
+    align-content: center;
+}
+
+.divide-dir{
+    width: 150px;
+    height: 400px;
+    background-size: 100% 100%;
+
+    float: left;
+}
+
+.divide-esq{
+    width: 150px;
+    height: 400px;
+
+    float: left; 
+}
+
+.entrar-jogo{
+    display: inline-block;
+    border: 1px solid black;
+    margin-top: 66px;
+    margin-left: 25px;
 }
