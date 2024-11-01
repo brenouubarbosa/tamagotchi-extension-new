@@ -29,30 +29,26 @@ let perguntas = [
 ];
 
 let perguntaAtual = 0;
+document.getElementById("pergunta").innerHTML=perguntas[perguntaAtual].pergunta;
 
-// Função para exibir a pergunta atual
-function mostrarPergunta() {
-    document.getElementById("pergunta").innerHTML = perguntas[perguntaAtual].pergunta;
-    document.getElementById("resposta").value = ""; // Limpa o campo de resposta
-    document.getElementById("mensagem").innerHTML = ""; // Limpa a mensagem
-}
 
-// Função para verificar a resposta do usuário
 function verificarResposta() {
     let respostaUsuario = document.getElementById("resposta").value.toLowerCase();
     let mensagem = document.getElementById("mensagem");
 
-    // Verifica se a resposta do usuário está correta
+
     if (respostaUsuario === perguntas[perguntaAtual].resposta) {
         mensagem.innerHTML = '<span style="color: green;">Correto!</span>';
     } else {
         mensagem.innerHTML = '<span style="color: red;">Errado! A resposta correta é ' + perguntas[perguntaAtual].resposta + '.</span>';
     }
 
-    // Avança para a próxima pergunta ou finaliza o quiz
+
     perguntaAtual++;
     if (perguntaAtual < perguntas.length) {
-        setTimeout(mostrarPergunta, 1000); // Mostra a próxima pergunta após 1 segundo
+        
+        document.getElementById("pergunta").innerHTML=perguntas[perguntaAtual].pergunta;
+        document.getElementById("resposta").value="";
     } else {
         mensagem.innerHTML = "Quiz finalizado!";
         document.getElementById("pergunta").innerHTML = "";
