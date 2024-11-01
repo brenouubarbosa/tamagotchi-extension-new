@@ -13,10 +13,18 @@ body {
     font-family: 'Mojang', sans-serif;
     color: white;
 }
-
+.p{
+    width: 95%;
+    border: solid black 2px;
+    height: 70px;
+    align-items: center;
+    margin: 0 auto;
+}
 #pergunta{
     font-family: 'Mojang', sans-serif;
     color: white;
+    letter-spacing: 2px; /* ajuste o valor conforme necessário */
+    font-size: medium;
 }
 .volta{
     margin-top: 6px;
@@ -92,6 +100,6 @@ input {
         align-items: center;
         justify-content: center;
         text-align: center;
-        margin-top: 20px;
+        
     
 }
