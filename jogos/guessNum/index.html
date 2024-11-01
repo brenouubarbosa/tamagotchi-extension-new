@@ -8,12 +8,13 @@
 </head>
 <body>
     <div class="game">
-        <h1>Adivinhe o Número</h1>
-        <a href="/jogos/menu.html"><button>VOLTAR AO MENU</button></a>
+        <div class="menu"><a href="../menu.html"><button class="volta"></button></a></div>
         <div id="jogo">
-            <p>Adivinhe o número de 1 a 100</p>
+            <p class="enum">Adivinhe o número de 1 a 100</p>
+            <div class="form">
             <input type="number" id="palpite" placeholder="Seu palpite">
-            <button id="btnAdivinhar">Adivinhar</button>
+            <button id="btnAdivinhar"></button>
+        </div>
             <p id="resultado"></p>
         </div>
         <script src="script.js"></script>
