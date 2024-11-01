@@ -8,11 +8,14 @@
 </head>
 <body>
     <div class="game">
-        <div class="menu"><a href="/jogos/menu.html"><button class="volta"></button></a></div>
+        <div class="menu"><a href="../menu.html"><button class="volta"></button></a></div>
         <div id="quiz">
             <h3 class="pergunta">Pergunta:</h3>
+            <p id="pergunta"></p>
+            <div class="form">
             <input type="text" id="resposta" placeholder="Sua resposta">
-            <button id="btnVerificar">Responder</button>
+            <button id="btnVerificar" onclick="verificarResposta"></button>
+        </div>
             <p id="mensagem"></p>
         </div>
         <script src="script.js"></script>
