@@ -32,7 +32,27 @@ function adivinharLetra() {
         document.getElementById("mensagem").innerHTML = "Você perdeu! A palavra era: " + palavra;
     } else if (!letrasDescobertas.includes("_")) {
         document.getElementById("mensagem").innerHTML = "Parabéns, você venceu!";
+        document.getElementById("btnJogarNovamente").style.display = "inline";
     }
 }
 
+function jogarNovamente() {
+    // Escolher uma nova palavra
+    palavra = palavras[Math.floor(Math.random() * palavras.length)];
+    letrasDescobertas = Array(palavra.length).fill("_");
+    tentativas = 6;
+    letrasErradas = [];
+
+    // Atualizar a interface
+    document.getElementById("palavra").innerHTML = letrasDescobertas.join(" ");
+    document.getElementById("tentativas").innerHTML = tentativas;
+    document.getElementById("letras-erradas").innerHTML = "";
+    document.getElementById("mensagem").innerHTML = "";
+    document.getElementById("btnJogarNovamente").style.display = "none"; // Esconder o botão de jogar novamente
+
+    // Limpar o campo de letra
+    document.getElementById("letra").value = "";
+}
+
 document.getElementById("btnAdivinhar").addEventListener("click", adivinharLetra);
+document.getElementById("btnJogarNovamente").addEventListener("click", jogarNovamente);
