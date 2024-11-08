@@ -15,7 +15,7 @@ let perguntas = [
     { pergunta: "Quantas patas tem um cachorro?", resposta: "4", opcoes: ["2", "3", "4", "5"] },
     { pergunta: "Qual é a cor da grama?", resposta: "verde", opcoes: ["vermelho", "azul", "verde", "amarelo"] },
     { pergunta: "Quem foi o inventor da lâmpada elétrica?", resposta: "thomas edison", opcoes: ["alexander graham bell", "nikola tesla", "thomas edison", "marie curie"] },
-    { pergunta: "Qual fruta é conhecida por ser azeda e amarela?", resposta: "limão", opcoes: ["maçã", "laranja", "banana", "limão"] },
+    { pergunta: "Qual fruta é conhecida por ser azeda e verde?", resposta: "limão", opcoes: ["maçã", "laranja", "banana", "limão"] },
     { pergunta: "Qual é o nome do satélite natural da Terra?", resposta: "lua", opcoes: ["marte", "sol", "lua", "terra"] },
     { pergunta: "O que usamos para escovar os dentes?", resposta: "escova de dentes", opcoes: ["pente", "escova de dentes", "toalha", "sabonete"] },
     { pergunta: "Qual parte do corpo usamos para ver?", resposta: "olhos", opcoes: ["mãos", "ouvidos", "olhos", "nariz"] },
@@ -30,13 +30,31 @@ let perguntas = [
 
 let perguntaAtual = 0;
 
+// Função para embaralhar um array
+function embaralhar(array) {
+    for (let i = array.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [array[i], array[j]] = [array[j], array[i]];
+    }
+    return array;
+}
+
+// Embaralha as perguntas no início
+perguntas = embaralhar(perguntas);
+
 function mostrarPergunta() {
     let perguntaElem = document.getElementById("pergunta");
     let opcoesElem = document.getElementById("opcoes");
+
+    // Exibe a pergunta atual
     perguntaElem.innerHTML = perguntas[perguntaAtual].pergunta;
     opcoesElem.innerHTML = "";
 
-    perguntas[perguntaAtual].opcoes.forEach(opcao => {
+    // Embaralha as opções de resposta
+    let opcoesEmbaralhadas = embaralhar([...perguntas[perguntaAtual].opcoes]);
+
+    // Cria os botões das opções
+    opcoesEmbaralhadas.forEach(opcao => {
         let btnOpcao = document.createElement("button");
         btnOpcao.innerHTML = opcao;
         btnOpcao.className = "opcao";
@@ -49,6 +67,7 @@ function selecionarOpcao(botaoSelecionado, opcaoSelecionada) {
     const respostaCorreta = perguntas[perguntaAtual].resposta;
     const opcoesElem = document.getElementById("opcoes");
 
+    // Verifica se a opção selecionada é correta e altera as cores
     if (opcaoSelecionada === respostaCorreta) {
         botaoSelecionado.style.backgroundColor = "green";
     } else {
@@ -61,6 +80,7 @@ function selecionarOpcao(botaoSelecionado, opcaoSelecionada) {
         });
     }
 
+    // Passa para a próxima pergunta
     perguntaAtual++;
     if (perguntaAtual < perguntas.length) {
         setTimeout(() => {

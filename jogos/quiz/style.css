@@ -2,7 +2,6 @@
 body {
     font-family: Arial, sans-serif;
     text-align: center;
-    background-color: #f4f4f4;
 }
 
 @font-face {
@@ -21,7 +20,9 @@ body {
     color: white;
     letter-spacing: 2px;
     font-size: medium;
-    margin-bottom: 20px;
+    margin-bottom: 15px;
+    margin-left: 4px;
+    margin-right: 4px;
 }
 
 #mensagem {

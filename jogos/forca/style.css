@@ -1,14 +1,9 @@
 body {
     font-family: Arial, sans-serif;
     text-align: center;
-    background-color: #f9f9f9;
 }
 
-body {
-    font-family: Arial, sans-serif;
-    text-align: center;
-    background-color: #f0f0f0;
-}
+
 p{
     color: white;
     font-family: "Mojang",sans-serif;
@@ -68,17 +63,6 @@ button {
 #mensagem {
     font-weight: bold;
     color: white;
-}
-
-.game{
-    width: 300px;
-    height: 400px;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: 100%;
-    margin-left: auto;
-    border: 8px solid burlywood;
-    position: relative;
 }
 
 #btnAdivinhar{
