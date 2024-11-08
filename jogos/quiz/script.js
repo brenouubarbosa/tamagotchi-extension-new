@@ -1,5 +1,5 @@
 let perguntas = [
-    { pergunta: "Qual  é  a  cor  do  céu  em  um  dia  ensolarado?", resposta: "azul" },
+    { pergunta: "Qual é a cor do céu em um dia ensolarado?", resposta: "azul" },
     { pergunta: "Quantos lados tem um triângulo?", resposta: "3" },
     { pergunta: "Qual é o planeta onde vivemos?", resposta: "terra" },
     { pergunta: "Quem descobriu o Brasil?", resposta: "pedro alvares cabral" },
@@ -11,11 +11,11 @@ let perguntas = [
     { pergunta: "Qual planeta é conhecido por ter anéis ao seu redor?", resposta: "saturno" },
     { pergunta: "Que bebida é feita com grãos de cacau?", resposta: "chocolate" },
     { pergunta: "Qual é o animal que faz 'au au'?", resposta: "cachorro" },
-    { pergunta: "Qual é o nome do lugar onde moram os peixes?", resposta: "aquario" },
+    { pergunta: "Qual é o nome do lugar onde moram os peixes?", resposta: "aquário" },
     { pergunta: "Quantas patas tem um cachorro?", resposta: "4" },
     { pergunta: "Qual é a cor da grama?", resposta: "verde" },
     { pergunta: "Quem foi o inventor da lâmpada elétrica?", resposta: "thomas edison" },
-    { pergunta: "Qual fruta é conhecida por ser azeda e amarela?", resposta: "limao" },
+    { pergunta: "Qual fruta é conhecida por ser azeda e amarela?", resposta: "limão" },
     { pergunta: "Qual é o nome do satélite natural da Terra?", resposta: "lua" },
     { pergunta: "O que usamos para escovar os dentes?", resposta: "escova de dentes" },
     { pergunta: "Qual parte do corpo usamos para ver?", resposta: "olhos" },
@@ -23,7 +23,7 @@ let perguntas = [
     { pergunta: "Quantos dias tem uma semana?", resposta: "7" },
     { pergunta: "Qual é a cor das zebras?", resposta: "preto e branco" },
     { pergunta: "Qual inseto faz mel?", resposta: "abelha" },
-    { pergunta: "Qual animal é conhecido por ser muito lento?", resposta: "bicho-preguica" },
+    { pergunta: "Qual animal é conhecido por ser muito lento?", resposta: "bicho-preguiça" },
     { pergunta: "Qual é a primeira letra do alfabeto?", resposta: "a" },
     { pergunta: "Quantas patas tem uma borboleta?", resposta: "6" }
 ];

@@ -2,9 +2,17 @@ let numeroSecreto = Math.floor(Math.random() * 100) + 1;
 let tentativas = 0;
 
 function adivinhar() {
-    let palpite = parseInt(document.getElementById("palpite").value);
+    let palpiteCampo = document.getElementById("palpite").value;
+    let palpite = parseInt(palpiteCampo);
+
+    // Verificar se o palpite é um número válido
+    if (isNaN(palpite)) {
+        document.getElementById("resultado").innerHTML = "Por favor, insira um número válido!";
+        return; // Sai da função se o palpite for inválido
+    }
+
     tentativas++;
-    
+
     if (palpite < numeroSecreto) {
         document.getElementById("resultado").innerHTML = "Muito baixo!";
     } else if (palpite > numeroSecreto) {
