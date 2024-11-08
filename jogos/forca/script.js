@@ -1,4 +1,4 @@
-let palavras = ["javascript", "programa", "web", "desafio"];
+let palavras = ["joguinhos", "programa", "girafa", "desafio","brasil","vidro","computador","carro"];
 let palavra = palavras[Math.floor(Math.random() * palavras.length)];
 let letrasDescobertas = Array(palavra.length).fill("_");
 let tentativas = 6;
