@@ -8,14 +8,18 @@
 </head>
 <body>
     <div class="game">
-        <h1>Pedra, Papel, Tesoura</h1>
-        <a href="/jogos/menu.html"><button>VOLTAR AO MENU</button></a>
+        <div class="menu"><a href="../menu.html"><button class="volta"></button></a></div>
         <div id="jogo">
-            <button id="btnPedra">Pedra</button>
-            <button id="btnPapel">Papel</button>
-            <button id="btnTesoura">Tesoura</button>
+            <button id="btnPedra"></button>
+            <button id="btnPapel"></button>
+            <button id="btnTesoura"></button>
             <p id="resultado"></p>
+            
         </div>
+        <div class="escolha">
+            <img id="imagemComputador" src="" alt="Escolha do Computador" style="display:none;">
+        </div>
+        
         <script src="script.js"></script>
     </div>
 </body>

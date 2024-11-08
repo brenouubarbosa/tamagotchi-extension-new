@@ -2,6 +2,18 @@ function jogar(escolhaJogador) {
     let opcoes = ['pedra', 'papel', 'tesoura'];
     let escolhaComputador = opcoes[Math.floor(Math.random() * 3)];
 
+    // Define o caminho completo para as imagens
+    const caminhoImagem = "../../images/";
+    const imagemComputador = document.getElementById("imagemComputador");
+    
+    imagemComputador.src = caminhoImagem + escolhaComputador + ".png"; // Define o caminho da imagem
+    imagemComputador.alt = "Computador escolheu " + escolhaComputador;
+    imagemComputador.style.display = 'block'; // Exibe a imagem
+
+    // Verificação no console para depuração
+    console.log("Escolha do computador:", escolhaComputador);
+    console.log("Caminho da imagem:", imagemComputador.src);
+
     let resultado = '';
     if (escolhaJogador === escolhaComputador) {
         resultado = "Empate!";
