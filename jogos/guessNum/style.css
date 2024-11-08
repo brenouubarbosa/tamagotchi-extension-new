@@ -88,3 +88,18 @@ button {
     border-radius: 5px;
     cursor: pointer;
 }
+
+#btnJogarNovamente{
+    margin: auto;
+    position: relative;
+    background-image: url(../../images/Jogar\ novamente.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 60px;
+    background-position: center;
+    background-color: inherit;
+    border-width: 0;
+    margin-bottom: 30px;
+    cursor: pointer;
+}
