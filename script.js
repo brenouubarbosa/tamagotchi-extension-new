@@ -132,7 +132,7 @@ setInterval(decreaseStatus, 5000);
 
 //Piscar aleatoriamente
 
-function piscarAleatorio() {
+/*function piscarAleatorio() {
  
 
     // Define o tempo aleatório para o próximo piscar entre 3 e 10 segundos
@@ -157,6 +157,7 @@ function piscarAleatorio() {
     }, tempoAleatorio);
      
 }
+*/
 
 // Inicializa a função de piscar aleatório ao carregar a página
 window.addEventListener('DOMContentLoaded', function() {
