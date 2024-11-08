@@ -1,3 +1,4 @@
+/* Estilo base */
 body {
     font-family: Arial, sans-serif;
     text-align: center;
@@ -6,26 +7,39 @@ body {
 
 @font-face {
     font-family: 'Mojang';
-    src: url('../../fontes/Mojang-Regular.ttf') format('truetype'); /* Substitua pelo caminho correto */
+    src: url('../../fontes/Mojang-Regular.ttf') format('truetype'); /* Verifique o caminho */
 }
 
-.pergunta{
+/* Estilos de textos */
+.pergunta {
     font-family: 'Mojang', sans-serif;
     color: white;
 }
-.p{
-    width: 95%;
-    height: 70px;
-    align-items: center;
-    margin: 0 auto;
-}
-#pergunta{
+
+#pergunta {
     font-family: 'Mojang', sans-serif;
     color: white;
-    letter-spacing: 2px; /* ajuste o valor conforme necessário */
+    letter-spacing: 2px;
     font-size: medium;
+    margin-bottom: 20px;
 }
-.volta{
+
+#mensagem {
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Estilo do container principal */
+#quiz {
+    margin-top: 10px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Botões de navegação */
+.volta {
     margin-top: 6px;
     margin-right: 240px;
     background-image: url(../../images/botãoVolta.png);
@@ -33,46 +47,11 @@ body {
     height: 50px;
     background-position: center;
     background-color: inherit;
-    border-width: 0;
-}
-
-.menu{
-    width: 99%;
-    height: 60px;
-    border: 2px solid red;
-}
-
-#quiz {
-    margin: 50px auto;
-    width: 300px;
-}
-
-input {
-    font-size: 16px;
-    margin-top: 10px;
-}
-
-#btnVerificar{
-    background-image: url(../../images/botãoQuiz.png);
-    background-size: cover;
-    background-repeat: no-repeat;
-    width: 100px;
-    height: 60px;
-    background-position: center;
-    background-color: inherit;
-    border-width: 0;
-    padding: 10px 20px;
-    margin-top: 3px;
-    border-radius: 5px;
+    border: none;
     cursor: pointer;
 }
 
-#mensagem {
-    font-weight: bold;
-    color: red;
-    margin-top: 20px;
-}
-
+/* Estilo do container do quiz */
 .game {
     width: 300px;
     height: 400px;
@@ -85,19 +64,39 @@ input {
     position: relative;
 }
 
-#resposta{
+/* Estilos dos botões de múltipla escolha */
+
+
+#resposta {
     border: none;
     border-radius: 5%;
     flex-direction: column;
     align-items: center;
     text-align: center;
 }
-.form{
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        text-align: center;
-        
-    
+
+#opcoes {
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+    gap: 10px;
+    margin-bottom: 20px;
 }
+
+#opcoes button {
+    background-color: #ddd;
+    border: 2px solid #bbb;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 16px;
+    color: #333;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#opcoes button:hover {
+    background-color: #c0e0f0;
+    color: #000;
+    border-color: #89c;
+}
+
