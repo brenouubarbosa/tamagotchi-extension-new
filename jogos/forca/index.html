@@ -8,14 +8,16 @@
 </head>
 <body>
     <div class="game">
-        <h1>Jogo da Forca</h1>
-        <a href="/jogos/menu.html"><button>VOLTAR AO MENU</button></a>
+        <div class="menu"><a href="../menu.html"><button class="volta"></button></a></div>
         <div id="jogo">
             <p id="palavra"></p>
+            <br>
             <p>Tentativas restantes: <span id="tentativas"></span></p>
             <p>Letras erradas: <span id="letras-erradas"></span></p>
+            <br>
             <input type="text" id="letra" maxlength="1" placeholder="Digite uma letra">
-            <button id="btnAdivinhar">Adivinhar</button>
+            <button id="btnAdivinhar"></button>
+            <br>
             <p id="mensagem"></p>
         </div>
         <script src="script.js"></script>
