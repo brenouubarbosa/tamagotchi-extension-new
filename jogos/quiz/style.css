@@ -21,7 +21,7 @@ body {
     color: white;
     letter-spacing: 2px;
     font-size: medium;
-    margin-bottom: 20px;
+    margin-bottom: 15px;
 }
 
 #mensagem {
@@ -80,12 +80,12 @@ body {
     flex-direction: column;
     width: 70%;
     gap: 10px;
-    margin-bottom: 20px;
+    margin-bottom: 15px;
 }
 
 #opcoes button {
     background-color: #ddd;
-    border: 2px solid #bbb;
+    border: none;
     border-radius: 5px;
     padding: 10px;
     font-size: 16px;
@@ -97,6 +97,5 @@ body {
 #opcoes button:hover {
     background-color: #c0e0f0;
     color: #000;
-    border-color: #89c;
 }
 
