@@ -1,43 +1,52 @@
 let perguntas = [
-    { pergunta: "Qual é a cor do céu em um dia ensolarado?", resposta: "Azul", opcoes: ["Azul", "Vermelho", "Verde", "Preto"] },
-    { pergunta: "Quantos lados tem um triângulo?", resposta: "3", opcoes: ["2", "3", "4", "5"] },
-    { pergunta: "Qual é o planeta onde vivemos?", resposta: "Terra", opcoes: ["Marte", "Terra", "Júpiter", "Vênus"] },
-    { pergunta: "Quem descobriu o Brasil?", resposta: "Pedro Alvares Cabral", opcoes: ["Cristóvão Colombo", "Pedro Alvares Cabral", "Vasco da Gama", "Fernão de Magalhães"] },
-    { pergunta: "Quantas letras tem a palavra 'sol'?", resposta: "3", opcoes: ["2", "3", "4", "5"] },
-    { pergunta: "O que as plantas precisam para fazer fotossíntese?", resposta: "Luz do Sol", opcoes: ["Oxigênio", "Luz do Sol", "Água", "Vento"] },
-    { pergunta: "Quantos segundos tem um minuto?", resposta: "60", opcoes: ["30", "45", "60", "120"] },
-    { pergunta: "Qual é o maior órgão do corpo humano?", resposta: "Pele", opcoes: ["Coração", "Pulmão", "Pele", "Fígado"] },
-    { pergunta: "Qual é o maior animal terrestre?", resposta: "Elefante", opcoes: ["Girafa", "Elefante", "Rinoceronte", "Urso"] },
-    { pergunta: "Qual planeta é conhecido por ter anéis ao seu redor?", resposta: "Saturno", opcoes: ["Marte", "Júpiter", "Saturno", "Urano"] },
-    { pergunta: "Que bebida é feita com grãos de cacau?", resposta: "Chocolate", opcoes: ["Café", "Chocolate", "Chá", "Refrigerante"] },
-    { pergunta: "Qual é o animal que faz 'au au'?", resposta: "Cachorro", opcoes: ["Gato", "Pássaro", "Cachorro", "Rato"] },
-    { pergunta: "Qual é o nome do lugar onde moram os peixes?", resposta: "Aquário", opcoes: ["Gaiola", "Ninho", "Aquário", "Floresta"] },
-    { pergunta: "Quantas patas tem um cachorro?", resposta: "4", opcoes: ["2", "3", "4", "5"] },
-    { pergunta: "Qual é a cor da grama?", resposta: "Verde", opcoes: ["Vermelho", "Azul", "Verde", "Amarelo"] },
-    { pergunta: "Quem foi o inventor da lâmpada elétrica?", resposta: "Thomas Edison", opcoes: ["Alexander Graham Bell", "Nikola Tesla", "Thomas Edison", "Marie Curie"] },
-    { pergunta: "Qual fruta é conhecida por ser azeda e amarela?", resposta: "Limão", opcoes: ["Maçã", "Laranja", "Banana", "Limão"] },
-    { pergunta: "Qual é o nome do satélite natural da Terra?", resposta: "Lua", opcoes: ["Marte", "Sol", "Lua", "Terra"] },
-    { pergunta: "O que usamos para escovar os dentes?", resposta: "Escova de Dentes", opcoes: ["Pente", "Escova de Dentes", "Toalha", "Sabonete"] },
-    { pergunta: "Qual parte do corpo usamos para ver?", resposta: "Olhos", opcoes: ["Mãos", "Ouvidos", "Olhos", "Nariz"] },
-    { pergunta: "Em que mês comemoramos o Natal?", resposta: "Dezembro", opcoes: ["Janeiro", "Outubro", "Novembro", "Dezembro"] },
-    { pergunta: "Quantos dias tem uma semana?", resposta: "7", opcoes: ["5", "6", "7", "8"] },
-    { pergunta: "Qual é a cor das zebras?", resposta: "Preto e Branco", opcoes: ["Preto e Branco", "Marrom e Branco", "Preto e Cinza", "Branco e Cinza"] },
-    { pergunta: "Qual inseto faz mel?", resposta: "Abelha", opcoes: ["Formiga", "Borboleta", "Abelha", "Mosca"] },
-    { pergunta: "Qual animal é conhecido por ser muito lento?", resposta: "Bicho-Preguiça", opcoes: ["Gato", "Cachorro", "Bicho-Preguiça", "Tartaruga"] },
-    { pergunta: "Qual é a primeira letra do alfabeto?", resposta: "A", opcoes: ["A", "B", "C", "D"] },
-    { pergunta: "Quantas patas tem uma borboleta?", resposta: "6", opcoes: ["4", "6", "8", "10"] }
+    { pergunta: "Quem foi o autor do famoso romance 'Dom Quixote'?", resposta: "Miguel de Cervantes", opcoes: ["Gabriel Garcia Marquez", "Jorge Luis Borges", "Miguel de Cervantes", "Mario Vargas Llosa"] },
+    { pergunta: "Qual elemento químico tem o símbolo 'Hg'?", resposta: "Mercúrio", opcoes: ["Hidrogênio", "Mercúrio", "Hélio", "Manganês"] },
+    { pergunta: "Em que ano a Revolução Francesa começou?", resposta: "1789", opcoes: ["1776", "1799", "1789", "1804"] },
+    { pergunta: "Qual é o número atômico do Oxigênio?", resposta: "8", opcoes: ["16", "8", "2", "12"] },
+    { pergunta: "Qual é o segundo maior oceano da Terra?", resposta: "Oceano Atlântico", opcoes: ["Oceano Pacífico", "Oceano Índico", "Oceano Atlântico", "Oceano Ártico"] },
+    { pergunta: "Qual dos seguintes filósofos foi mentor de Alexandre, o Grande?", resposta: "Aristóteles", opcoes: ["Platão", "Sócrates", "Aristóteles", "Pitágoras"] },
+    { pergunta: "Qual é a capital da Austrália?", resposta: "Canberra", opcoes: ["Sydney", "Melbourne", "Canberra", "Brisbane"] },
+    { pergunta: "Qual é o melhor prof de informática do IF?", resposta: ["Luis", "Michelle", "Ismael"], opcoes: ["Luis", "Michelle", "Fieno", "Ismael"] },
+    { pergunta: "Quem pintou a obra 'A Última Ceia'?", resposta: "Leonardo da Vinci", opcoes: ["Michelangelo", "Raphael", "Leonardo da Vinci", "Vincent van Gogh"] },
+    { pergunta: "Qual é o maior planeta do sistema solar?", resposta: "Júpiter", opcoes: ["Saturno", "Júpiter", "Urano", "Netuno"] },
+    { pergunta: "Em que ano o homem pisou na Lua pela primeira vez?", resposta: "1969", opcoes: ["1965", "1969", "1972", "1963"] },
+    { pergunta: "Qual é o símbolo químico do Ouro?", resposta: "Au", opcoes: ["Ag", "Au", "Cu", "Fe"] },
+    { pergunta: "Quem escreveu o romance '1984'?", resposta: "George Orwell", opcoes: ["Aldous Huxley", "George Orwell", "Ray Bradbury", "J.R.R. Tolkien"] },
+    { pergunta: "Em qual continente está localizada a nação de Egito?", resposta: "África", opcoes: ["Ásia", "África", "América", "Europa"] },
+    { pergunta: "Qual é a capital do Japão?", resposta: "Tóquio", opcoes: ["Seul", "Tóquio", "Pequim", "Bangcoc"] },
+    { pergunta: "Quem foi o criador da teoria da relatividade?", resposta: "Albert Einstein", opcoes: ["Isaac Newton", "Galileu Galilei", "Albert Einstein", "Nikola Tesla"] },
+    { pergunta: "Qual é o maior rio do mundo em volume de água?", resposta: "Amazônia", opcoes: ["Nilo", "Amazônia", "Yangtsé", "Mississipi"] },
+    { pergunta: "Qual é o nome da maior floresta tropical do mundo?", resposta: "Amazônica", opcoes: ["Congo", "Amazônica", "Taiga", "Boreal"] }
 ];
 
 
 let perguntaAtual = 0;
 
+// Função para embaralhar um array
+function embaralhar(array) {
+    for (let i = array.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [array[i], array[j]] = [array[j], array[i]];
+    }
+    return array;
+}
+
+// Embaralha as perguntas no início
+perguntas = embaralhar(perguntas);
+
 function mostrarPergunta() {
     let perguntaElem = document.getElementById("pergunta");
     let opcoesElem = document.getElementById("opcoes");
+
+    // Exibe a pergunta atual
     perguntaElem.innerHTML = perguntas[perguntaAtual].pergunta;
     opcoesElem.innerHTML = "";
 
-    perguntas[perguntaAtual].opcoes.forEach(opcao => {
+    // Embaralha as opções de resposta
+    let opcoesEmbaralhadas = embaralhar([...perguntas[perguntaAtual].opcoes]);
+
+    // Cria os botões das opções
+    opcoesEmbaralhadas.forEach(opcao => {
         let btnOpcao = document.createElement("button");
         btnOpcao.innerHTML = opcao;
         btnOpcao.className = "opcao";
@@ -47,21 +56,19 @@ function mostrarPergunta() {
 }
 
 function selecionarOpcao(botaoSelecionado, opcaoSelecionada) {
-    const respostaCorreta = perguntas[perguntaAtual].resposta;
+    const respostasCorretas = perguntas[perguntaAtual].resposta;
     const opcoesElem = document.getElementById("opcoes");
 
-    if (opcaoSelecionada === respostaCorreta) {
-        botaoSelecionado.style.backgroundColor = "green";
-    } else {
-        botaoSelecionado.style.backgroundColor = "red";
-        
-        Array.from(opcoesElem.children).forEach(botao => {
-            if (botao.innerHTML === respostaCorreta) {
-                botao.style.backgroundColor = "green";
-            }
-        });
-    }
+    // Altera as cores das opções
+    Array.from(opcoesElem.children).forEach(botao => {
+        if (respostasCorretas.includes(botao.innerHTML)) {
+            botao.style.backgroundColor = "green";  // Respostas corretas em verde
+        } else if (botao === botaoSelecionado && !respostasCorretas.includes(opcaoSelecionada)) {
+            botao.style.backgroundColor = "red";  // Resposta incorreta em vermelho
+        }
+    });
 
+    // Avança para a próxima pergunta após um tempo
     perguntaAtual++;
     if (perguntaAtual < perguntas.length) {
         setTimeout(() => {
