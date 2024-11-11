@@ -7,7 +7,7 @@ function jogar(escolhaJogador) {
     const imagemComputador = document.getElementById("imagemComputador");
     
     imagemComputador.src = caminhoImagem + escolhaComputador + ".png"; // Define o caminho da imagem
-    imagemComputador.alt = "Computador escolheu " + escolhaComputador;
+    imagemComputador.alt = "Computador  escolheu  " + escolhaComputador;
     imagemComputador.style.display = 'block'; // Exibe a imagem
 
     // Verificação no console para depuração
@@ -27,7 +27,7 @@ function jogar(escolhaJogador) {
         resultado = "Você perdeu!";
     }
 
-    document.getElementById("resultado").innerHTML = "Computador escolheu " + escolhaComputador + ". " + resultado;
+    document.getElementById("resultado").innerHTML = "Computador  escolheu   " + escolhaComputador + ". " + resultado;
 }
 
 // Adiciona os event listeners aos botões
