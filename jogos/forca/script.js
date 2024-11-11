@@ -1,11 +1,22 @@
-let palavras = ["joguinhos", "programa", "girafa", "desafio","brasil","vidro","computador","carro"];
-let palavra = palavras[Math.floor(Math.random() * palavras.length)];
-let letrasDescobertas = Array(palavra.length).fill("_");
-let tentativas = 6;
-let letrasErradas = [];
+let palavras = ["joguinhos", "programa", "girafa", "desafio", "brasil", "vidro", "computador", "carro"];
+let palavra, letrasDescobertas, tentativas, letrasErradas;
 
-document.getElementById("palavra").innerHTML = letrasDescobertas.join(" ");
-document.getElementById("tentativas").innerHTML = tentativas;
+function iniciarJogo() {
+    palavra = palavras[Math.floor(Math.random() * palavras.length)];
+    letrasDescobertas = Array(palavra.length).fill("_");
+    tentativas = 6;
+    letrasErradas = [];
+
+    document.getElementById("palavra").innerHTML = letrasDescobertas.join(" ");
+    document.getElementById("tentativas").innerHTML = tentativas;
+    document.getElementById("letras-erradas").innerHTML = letrasErradas.join(", ");
+    document.getElementById("mensagem").innerHTML = "";
+    document.getElementById("btnJogarNovamente").style.display = "none";
+    
+    // Reativar o input e o botão de adivinhar
+    document.getElementById("letra").disabled = false;
+    document.getElementById("btnAdivinhar").disabled = false;
+}
 
 function adivinharLetra() {
     let letra = document.getElementById("letra").value.toLowerCase();
@@ -20,8 +31,10 @@ function adivinharLetra() {
             }
         }
     } else {
-        letrasErradas.push(letra);
-        tentativas--;
+        if (!letrasErradas.includes(letra)) {
+            letrasErradas.push(letra);
+            tentativas--;
+        }
     }
 
     document.getElementById("palavra").innerHTML = letrasDescobertas.join(" ");
@@ -30,9 +43,22 @@ function adivinharLetra() {
 
     if (tentativas === 0) {
         document.getElementById("mensagem").innerHTML = "Você perdeu! A palavra era: " + palavra;
+        finalizarJogo();
     } else if (!letrasDescobertas.includes("_")) {
         document.getElementById("mensagem").innerHTML = "Parabéns, você venceu!";
+        finalizarJogo();
     }
 }
 
+function finalizarJogo() {
+    // Desabilitar o input e o botão de adivinhar
+    document.getElementById("letra").disabled = true;
+    document.getElementById("btnAdivinhar").disabled = true;
+    // Mostrar o botão de jogar novamente
+    document.getElementById("btnJogarNovamente").style.display = "block";
+}
+
 document.getElementById("btnAdivinhar").addEventListener("click", adivinharLetra);
+document.getElementById("btnJogarNovamente").addEventListener("click", iniciarJogo);
+
+iniciarJogo();
