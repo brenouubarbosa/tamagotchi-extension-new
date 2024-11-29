@@ -34,8 +34,8 @@ p{
     margin: 50px auto;
     width: 300px;
     background-size: auto;
-    
 }
+
 
 .volta{
     margin-top: 6px;
@@ -83,21 +83,13 @@ button {
 
 #btnAdivinhar{
     background-image: url(../../images/btnAdivinhar.png);
-    background-size: cover;
-    background-repeat: no-repeat;
-    width: 100px;
-    height: 60px;
-    background-position: center;
-    background-color: inherit;
-    border-width: 0;
-    padding: 10px 20px;
-    margin-top: 3px;
-    border-radius: 5px;
-    cursor: pointer;
 }
 
 #btnJogarNovamente{
     background-image: url(../../images/Jogar\ novamente.png);
+}
+
+#btnAdivinhar, #btnJogarNovamente{
     background-size: cover;
     background-repeat: no-repeat;
     width: 100px;
