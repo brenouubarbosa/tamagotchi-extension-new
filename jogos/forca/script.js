@@ -21,11 +21,13 @@ function iniciarJogo() {
     document.getElementById("tentativas").innerHTML = tentativas;
     document.getElementById("letras-erradas").innerHTML = letrasErradas.join(", ");
     document.getElementById("mensagem").innerHTML = "";
+
+    // Resetar visibilidade dos botões
+    document.getElementById("btnAdivinhar").style.display = "inline-block";
     document.getElementById("btnJogarNovamente").style.display = "none";
-    
-    // Reativar o input e o botão de adivinhar
+
+    // Reativar input
     document.getElementById("letra").disabled = false;
-    document.getElementById("btnAdivinhar").disabled = false;
 }
 
 function adivinharLetra() {
@@ -61,11 +63,12 @@ function adivinharLetra() {
 }
 
 function finalizarJogo() {
-    // Desabilitar o input e o botão de adivinhar
+    // Desabilitar o input
     document.getElementById("letra").disabled = true;
-    document.getElementById("btnAdivinhar").disabled = true;
-    // Mostrar o botão de jogar novamente
-    document.getElementById("btnJogarNovamente").style.display = "block";
+
+    // Alternar visibilidade dos botões
+    document.getElementById("btnAdivinhar").style.display = "none";
+    document.getElementById("btnJogarNovamente").style.display = "inline-block";
 }
 
 document.getElementById("btnAdivinhar").addEventListener("click", adivinharLetra);
