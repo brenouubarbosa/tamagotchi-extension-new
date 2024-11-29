@@ -9,11 +9,18 @@ body {
     text-align: center;
     background-color: #f0f0f0;
 }
+
 p{
     color: white;
     font-family: "Mojang",sans-serif;
     font-size: small;
 }
+
+#palavra p{
+    margin-bottom: -1;
+    margin-top: 20px;
+}
+
 @font-face {
     font-family: 'Mojang';
     src: url('../../fontes/Mojang-Regular.ttf') format('truetype'); /* Substitua pelo caminho correto */
@@ -30,12 +37,12 @@ p{
     border: 8px solid burlywood;
     position: relative;
 }
+
 #jogo {
-    margin: 50px auto;
+    margin:5px auto;
     width: 300px;
     background-size: auto;
 }
-
 
 .volta{
     margin-top: 6px;
@@ -68,6 +75,11 @@ button {
 #mensagem {
     font-weight: bold;
     color: white;
+    padding: 5px;
+}
+
+#mesagem p {
+    padding: 5px;
 }
 
 .game{
@@ -93,15 +105,15 @@ button {
     background-size: cover;
     background-repeat: no-repeat;
     width: 100px;
-    height: 60px;
+    height: 40px;
     background-position: center;
     background-color: inherit;
     border-width: 0;
-    padding: 10px 20px;
+    padding: 10px 10px;
     border-radius: 5px;
     cursor: pointer;
     margin-left: auto;
     margin-right: auto;
-    margin-bottom: 4px;
-    margin-top: -4px;
+    margin-bottom: -20px;
+    margin-top: 5px;
 }
