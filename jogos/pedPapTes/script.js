@@ -1,4 +1,11 @@
 function jogar(escolhaJogador) {
+    
+    document.getElementById("btnPedra").style.borderWidth = 0;
+    document.getElementById("btnPapel").style.borderWidth = 0;
+    document.getElementById("btnTesoura").style.borderWidth = 0;
+    document.getElementById("btn"+escolhaJogador).style.borderBottom = "5px solid darkgreen";
+    escolhaJogador = escolhaJogador.toLowerCase();
+
     let opcoes = ['pedra', 'papel', 'tesoura'];
     let escolhaComputador = opcoes[Math.floor(Math.random() * 3)];
 
@@ -27,10 +34,11 @@ function jogar(escolhaJogador) {
         resultado = "Você perdeu!";
     }
 
-    document.getElementById("resultado").innerHTML = "Computador  escolheu   " + escolhaComputador + ". " + resultado;
+    document.getElementById("resultado").innerHTML = "Pintinho  escolheu   " + escolhaComputador + ".<br><strong>" + resultado + "</strong>";
+    
 }
 
 // Adiciona os event listeners aos botões
-document.getElementById("btnPedra").addEventListener("click", () => jogar('pedra'));
-document.getElementById("btnPapel").addEventListener("click", () => jogar('papel'));
-document.getElementById("btnTesoura").addEventListener("click", () => jogar('tesoura'));
+document.getElementById("btnPedra").addEventListener("click", () => jogar('Pedra'));
+document.getElementById("btnPapel").addEventListener("click", () => jogar('Papel'));
+document.getElementById("btnTesoura").addEventListener("click", () => jogar('Tesoura'));
