@@ -1,6 +1,15 @@
 let numeroSecreto = Math.floor(Math.random() * 100) + 1;
 let tentativas = 0;
 
+
+document.addEventListener("keydown", function(event) {
+    if (event.key === "Enter") {
+        const btnAdivinhar = document.getElementById("btnAdivinhar");
+        if (btnAdivinhar && btnAdivinhar.style.display !== "none") {
+            btnAdivinhar    .click();
+        }
+    }
+});
 function adivinhar() {
     let palpiteCampo = document.getElementById("palpite").value;
     let palpite = parseInt(palpiteCampo);

@@ -1,6 +1,16 @@
 let palavras = ["joguinhos", "programa", "girafa", "desafio", "brasil", "vidro", "computador", "carro"];
 let palavra, letrasDescobertas, tentativas, letrasErradas;
 
+
+document.addEventListener("keydown", function(event) {
+    if (event.key === "Enter") {
+        const btnAdivinhar = document.getElementById("btnAdivinhar");
+        if (btnAdivinhar && btnAdivinhar.style.display !== "none") {
+            btnAdivinhar    .click();
+        }
+    }
+});
+
 function iniciarJogo() {
     palavra = palavras[Math.floor(Math.random() * palavras.length)];
     letrasDescobertas = Array(palavra.length).fill("_");
