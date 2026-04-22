@@ -141,6 +141,6 @@ A) Instalar como extensão no Google Chrome (recomendado)
 Este projeto foi desenvolvido por:  
 
 - [Thiago Andrade](https://github.com/thiago0410) — vá até o perfil  
-- [Nycolle Pascoal](https://github.com/NycollePascoa) — vá até o perfil  
+- [Nycolle Pascoal](https://github.com/NycollePascoal) — vá até o perfil  
 - [Breno Barbosa](https://github.com/brenouubarbosa) — vá até o perfil  
-- [Eduardo Lima](https://guthub.com/Dudruu ) - vá até o perfil
+- [Eduardo Lima](https://github.com/Dudruu ) - vá até o perfil
